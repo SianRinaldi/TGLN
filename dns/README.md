@@ -11,7 +11,7 @@ Records for moving thegirlsleadershipnetwork.org off HostGator.
 
 ### Mail
 
-| Mailbox | Stored | Status |
+| Mailbox | Stored | Decision |
 |---|---|---|
 | admin@ | 315.43 MB | In use. Migrate. |
 | sydney@ | 418.01 MB | Not in use |
@@ -28,7 +28,9 @@ Records for moving thegirlsleadershipnetwork.org off HostGator.
 - SPF: `v=spf1 a mx include:websitewelcome.com ~all`.
 - DKIM: `default._domainkey` (HostGator key).
 - DMARC: none.
-- Forwarders, default (catch-all) address and autoresponders: not yet checked.
+- Forwarders: none. Default (catch-all) address: none.
+
+Decision (Sunday 13 December 2026): only admin@ moves. The other mailboxes have not been used in about 10 years and will not be backed up or migrated.
 
 ### Other things on the same HostGator account
 
