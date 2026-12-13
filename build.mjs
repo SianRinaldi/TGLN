@@ -43,7 +43,7 @@ function head(page) {
 <title>${e(title)}</title>
 <meta name="description" content="${e(desc)}">
 <link rel="canonical" href="${SITE}${page.path}">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="${C.comingSoon.enabled && page.path !== "/" ? "noindex, nofollow" : "index, follow, max-image-preview:large"}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_AU">
 <meta property="og:site_name" content="${e(C.site.name)}">
@@ -63,7 +63,7 @@ ${page.schema ? `<script type="application/ld+json">${JSON.stringify(page.schema
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="masthead">
+${page.bare ? `<main id="main">` : `<header class="masthead">
   <div class="wrap">
     <a class="brand" href="/" aria-label="${e(C.site.name)}, home">
       <img src="/img/logo-inline.webp" width="600" height="216" alt="${e(C.site.name)}">
@@ -77,7 +77,7 @@ ${page.schema ? `<script type="application/ld+json">${JSON.stringify(page.schema
     </nav>
   </div>
 </header>
-<main id="main">`;
+<main id="main">`}`;
 }
 
 function foot() {
@@ -376,6 +376,64 @@ function policyPage(p, path) {
   return head({ path, title: p.title, description: p.intro }) + body + foot();
 }
 
+function comingSoonPage() {
+  const c = C.comingSoon;
+  const formReady = c.googleFormId && c.googleFormEmailEntry;
+  const social = Object.entries(C.site.social)
+    .map(([k, v]) => `<li><a href="${e(v)}" rel="me noopener">${e(k)}</a></li>`)
+    .join("");
+  const form = formReady
+    ? `<form class="interest" id="interest" action="https://docs.google.com/forms/d/e/${e(c.googleFormId)}/formResponse" method="post">
+      <label for="interest-email">${e(c.emailLabel)}</label>
+      <div class="interest-row">
+        <input id="interest-email" name="entry.${e(c.googleFormEmailEntry)}" type="email" autocomplete="email" required>
+        <button class="btn" type="submit">${e(c.buttonLabel)}</button>
+      </div>
+      <p class="note">${e(c.privacyNote)}</p>
+    </form>
+    <p class="interest-status" id="interest-status" role="status" aria-live="polite"></p>`
+    : `<div class="btn-row"><a class="btn" href="mailto:${e(C.site.email)}?subject=${encodeURIComponent(c.emailSubject)}">${e(c.buttonLabel)}</a></div>
+    <p class="note">${e(c.privacyNote)}</p>`;
+
+  const body = `
+<section class="soon"><div class="narrow">
+  <img class="soon-logo" src="/img/logo-inline.webp" width="600" height="216" alt="${e(C.site.name)}">
+  ${markRule}
+  <h1>${e(c.heading)}</h1>
+  <p class="lede">${e(c.body)}</p>
+  <div class="reg">
+    <h2>${e(c.formHeading)}</h2>
+    <p>${e(c.formBody)}</p>
+    ${form}
+  </div>
+</div></section>
+</main>
+<footer class="footer soon-footer">
+  <div class="narrow">
+    <p>${e(c.questionsLabel)} <a href="mailto:${e(C.site.email)}">${e(C.site.email)}</a></p>
+    <ul class="soon-social" aria-label="${e(c.socialLabel)}">${social}</ul>
+    <p class="acknowledgement">${e(C.site.acknowledgement)}</p>
+    <div class="colophon">
+      <span>&copy; ${new Date().getFullYear()} ${e(C.site.name)}</span>
+      <span>Canberra, Australia</span>
+    </div>
+  </div>
+</footer>
+${formReady ? `<script>
+  var f = document.getElementById("interest"), s = document.getElementById("interest-status");
+  f.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var b = f.querySelector("button"); b.disabled = true;
+    fetch(f.action, { method: "POST", mode: "no-cors", body: new FormData(f) })
+      .then(function () { f.hidden = true; s.textContent = ${JSON.stringify(c.thanks)}; })
+      .catch(function () { b.disabled = false; s.innerHTML = ${JSON.stringify(e(c.error) + ` <a href="mailto:${e(C.site.email)}">${e(C.site.email)}</a>`)}; });
+  });
+</script>` : ""}
+</body>
+</html>`;
+  return head({ path: "/", title: C.site.name, bare: true }) + body;
+}
+
 function notFoundPage() {
   const body = `<section><div class="narrow prose">
     ${markRule}
@@ -393,7 +451,12 @@ mkdirSync(OUT, { recursive: true });
 cpSync("public", OUT, { recursive: true });
 cpSync("src/styles.css", join(OUT, "styles.css"));
 
-write("/", homePage());
+if (C.comingSoon.enabled) {
+  write("/", comingSoonPage());
+  write("/preview/", homePage().replace('content="index, follow, max-image-preview:large"', 'content="noindex, nofollow"'));
+} else {
+  write("/", homePage());
+}
 write("/our-story/", ourStoryPage());
 write("/the-network/", networkPage());
 write("/girls-run-the-world/", grtwPage());
@@ -404,7 +467,7 @@ if (C.privacy.published) write("/privacy/", policyPage(C.privacy, "/privacy/"));
 for (const post of C.blog.posts) write(`/blog/${post.slug}/`, postPage(post));
 writeFileSync(join(OUT, "404.html"), notFoundPage());
 
-const urls = [
+const urls = C.comingSoon.enabled ? ["/"] : [
   "/",
   "/girls-run-the-world/",
   "/the-network/",
@@ -423,4 +486,4 @@ writeFileSync(
 );
 writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
-console.log(`Built ${urls.length + 1} pages into ${OUT}/`);
+console.log(`Built into ${OUT}/${C.comingSoon.enabled ? " (holding page on, full home page at /preview/)" : ""}`);
