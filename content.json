@@ -15,6 +15,25 @@
       "TikTok": "https://www.tiktok.com/@tgln_cbr"
     }
   },
+  "comingSoon": {
+    "_help": "While enabled is true, the home page is this holding page and the rest of the site is hidden from search engines. The full home page stays viewable at /preview/. Set enabled to false to put the full site back.",
+    "enabled": true,
+    "heading": "new website coming soon",
+    "body": "We’re giving our website a fresh look. It’ll be back soon, with everything you need to know about joining the network in 2027.",
+    "formHeading": "register interest for 2027",
+    "formBody": "Leave your email and you’ll be the first to hear when 2027 registrations open. Parents, carers and teachers are welcome too.",
+    "emailLabel": "email address",
+    "buttonLabel": "register my interest",
+    "privacyNote": "We’ll only use your email to tell you about TGLN registrations. Ask us any time and we’ll remove it.",
+    "thanks": "Thanks, you’re on the list. We’ll be in touch when 2027 registrations open.",
+    "error": "Something went wrong and we didn’t get your email. Please email us instead and we’ll add you to the list.",
+    "emailSubject": "Register interest for 2027",
+    "questionsLabel": "Questions? Email",
+    "socialLabel": "Follow TGLN",
+    "_formHelp": "Paste the Google Form's ID and the email question's entry number here. Ask whoever built the site to find these from the form link. Until both are filled in, the page shows an email button instead of the form.",
+    "googleFormId": "",
+    "googleFormEmailEntry": ""
+  },
   "registration": {
     "_help": "This block controls the big banner on the home page. Set status to open, closed or soon. Change the year and the button each time registrations change.",
     "status": "closed",

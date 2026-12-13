@@ -329,3 +329,21 @@ ul.ticks li::before {
 .footer-mark { width: 54px; margin-bottom: 1.25rem; }
 
 .footer h3 { font-size: 1.0625rem; letter-spacing: 0; }
+
+/* ------------------------------------------------------- holding page ---- */
+
+.soon { padding-block: clamp(2.5rem, 7vw, 5rem) var(--stack); }
+.soon-logo { width: min(380px, 80%); margin-bottom: clamp(2rem, 5vw, 3rem); }
+.soon .lede { margin-bottom: 2.5rem; }
+.interest label { display: block; font-family: var(--font-display); font-weight: 600; margin: 1.5rem 0 0.5rem; color: var(--purple-deep); }
+.interest-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.interest-row input {
+  flex: 1 1 16rem; min-width: 0; font: inherit; font-weight: 400; color: var(--ink);
+  padding: 0.8rem 1rem; border: 2px solid var(--ink-soft); border-radius: 999px; background: var(--paper);
+}
+.interest-row .btn { flex: 0 0 auto; }
+.interest-row .btn:disabled { opacity: 0.6; cursor: progress; }
+.interest-status { margin: 1.25rem 0 0; font-weight: 400; }
+.interest-status:empty { display: none; }
+.soon-footer { padding-block: 3rem 2rem; }
+.soon-social { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; padding: 0; margin: 0 0 1.5rem; }
