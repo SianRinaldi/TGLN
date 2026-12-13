@@ -35,3 +35,7 @@ Decision (Sunday 13 December 2026): only admin@ moves. The other mailboxes have 
 ### Other things on the same HostGator account
 
 - Subdomains `pogr2021` and `thebarrenspinsters`, each with its own DKIM key. These look like other sites (possibly addon domains). Confirm before cancelling HostGator.
+
+## Decisions
+
+- **Sunday 13 December 2026, new email host:** add thegirlsleadershipnetwork.org as a secondary domain in the existing sianrinaldi.com Google Workspace (interim). admin@ will be a Google Group delivering to a mailbox in that Workspace. Old admin@ mail is kept as a downloaded backup, not imported. Review this set-up later.
