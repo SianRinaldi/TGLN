@@ -5,13 +5,13 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
-    { "source": "/resources", "destination": "/get-involved/", "permanent": true },
-    { "source": "/epsiode1", "destination": "/blog/gamification-and-motivation-with-kerstin-oberprieler/", "permanent": true },
-    { "source": "/2020/07", "destination": "/blog/", "permanent": true },
-    { "source": "/author/:slug", "destination": "/blog/", "permanent": true },
+    { "source": "/resources{/}?", "destination": "/get-involved/", "permanent": true },
+    { "source": "/epsiode1{/}?", "destination": "/blog/gamification-and-motivation-with-kerstin-oberprieler/", "permanent": true },
+    { "source": "/2020/07{/}?", "destination": "/blog/", "permanent": true },
+    { "source": "/author/:slug{/}?", "destination": "/blog/", "permanent": true },
     { "source": "/wp-admin/:path*", "destination": "/", "permanent": true },
     { "source": "/wp-login.php", "destination": "/", "permanent": true },
-    { "source": "/feed", "destination": "/blog/", "permanent": true }
+    { "source": "/feed{/}?", "destination": "/blog/", "permanent": true }
   ],
   "headers": [
     {
