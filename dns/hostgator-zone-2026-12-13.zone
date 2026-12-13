@@ -1,0 +1,86 @@
+; Zone file for thegirlsleadershipnetwork.org
+; Captured Sunday 13 December 2026 from HostGator cPanel Zone Editor (server gator4061.hostgator.com)
+; Authoritative nameservers at the time: ns8121.hostgator.com, ns8122.hostgator.com
+; TTL "4 Hours" in cPanel = 14400 seconds.
+; MX priority was not shown in the copy; cPanel default is 0.
+; This is a record of the zone BEFORE any migration change. Do not edit; add a new dated file instead.
+
+$ORIGIN thegirlsleadershipnetwork.org.
+$TTL 14400
+
+; ---- Apex and web ----
+@                                   IN A      192.185.16.162
+www                                 IN CNAME  thegirlsleadershipnetwork.org.
+localhost                           IN A      127.0.0.1
+
+; ---- Mail ----
+@                                   IN MX 0   mail.thegirlsleadershipnetwork.org.
+mail                                IN A      192.185.16.162
+@                                   IN TXT    "v=spf1 a mx include:websitewelcome.com ~all"
+default._domainkey                  IN TXT    "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmsF8Ce9YrPkxURTMp13+qXUbnt79QTw1MuD/MnhpokdoK58vH3tl/+7CING5VKgQwA9hY2cBEnKd67YWIDq/Yn6W+kzeCdFpSqm4mSEcuTx+BKVm9YSVAisxSz5IMO0vSXgop1jJmXzHH+2CnL7go6fh+pV1LrZv3npp9a89smY0xxKyDIwmUprCVNaQsKP8cVATg01wzp9ZotfczpoxNw0l9RMDBOQy07w55x2Nyzs+upShJk35Y8E7hmnv67uVB6yxhBmAelxUbEP1LudH+HBwVzOd0yXOPsAWSDygDR+DmhKCgGRIu7/9iOTu8mh7UPN9R823ikSILKCQfVLc8wIDAQAB;"
+; (no DMARC record exists)
+
+; ---- cPanel service hostnames ----
+autoconfig                          IN A      192.185.16.162
+autodiscover                        IN A      192.185.16.162
+cpcalendars                         IN A      192.185.16.162
+cpcontacts                          IN A      192.185.16.162
+webdisk                             IN A      192.185.16.162
+whm                                 IN A      192.185.16.162
+cpanel                              IN CNAME  thegirlsleadershipnetwork.org.
+ftp                                 IN CNAME  thegirlsleadershipnetwork.org.
+webmail                             IN CNAME  thegirlsleadershipnetwork.org.
+_caldav._tcp                        IN TXT    "path=/"
+_caldavs._tcp                       IN TXT    "path=/"
+_carddav._tcp                       IN TXT    "path=/"
+_carddavs._tcp                      IN TXT    "path=/"
+; SRV priority/weight/port not shown in the copy; values below are the targets only.
+; _autodiscover._tcp   SRV -> cpanelemaildiscovery.cpanel.net.
+; _caldav._tcp         SRV -> gator4061.hostgator.com.
+; _caldavs._tcp        SRV -> gator4061.hostgator.com.
+; _carddav._tcp        SRV -> gator4061.hostgator.com.
+; _carddavs._tcp       SRV -> gator4061.hostgator.com.
+
+; ---- SSL certificate validation (HostGator AutoSSL / Comodo) ----
+_417893ae45c724655638aa0110175791   IN CNAME  5ee6e9f6ea44b2dee6690a5b063db02e.a7d597414fa8dcb3b46744544ceed1e4.5c5d284985d9508cba77.comodoca.com.
+_8dade577f63cf8f31c56ec777b5fcdc8   IN CNAME  e59697025166f3fa6683241e0a65ec9b.1717f98657d6f6fdc339fb3f9c83f08d.570734f8487425042adc.comodoca.com.
+_acme-challenge                     IN TXT    "W-7oZDy7_0pReDOlInKvSSjxO0T4DK_c6cGIRcft1gs"
+_cpanel-dcv-test-record             IN TXT    "_cpanel-dcv-test-record=HQb2t1haxSlsh_6n6FfESSECrNo0zWOGftohrnQWqv631l892tWm9w4gtp32AawM"
+
+; ---- Subdomain: pogr2021 (other site on the same HostGator account) ----
+pogr2021                            IN A      192.185.16.162
+www.pogr2021                        IN A      192.185.16.162
+autoconfig.pogr2021                 IN A      192.185.16.162
+autodiscover.pogr2021               IN A      192.185.16.162
+cpanel.pogr2021                     IN A      192.185.16.162
+cpcalendars.pogr2021                IN A      192.185.16.162
+cpcontacts.pogr2021                 IN A      192.185.16.162
+webdisk.pogr2021                    IN A      192.185.16.162
+webmail.pogr2021                    IN A      192.185.16.162
+whm.pogr2021                        IN A      192.185.16.162
+default._domainkey.pogr2021         IN TXT    "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA+k0RB0VxmJpNdMo+wJCfVSWALzzCS30pNVimkHQRfhNaqgAYW497n/yrKiJ83xU2RsC/9M6mlL5aAGTawH6+NRDov6y1EzGxniSMtUmtp8Nt2vV/GQwssaQrPWcRjnRyexp62YMeA7PmcQ32MjlxEmfLkueDFtFjT6sza9616f/Po0ISBAP4HRrPeL/QX9PhtdSENERsuzdcRe0fvgY34Mtuypmz96zx2n52QGQD77C6QeOHyLfQXp0oF/loqt0ecJ5oYpIy4sJUi7QVf074RKHKCNryBuyq/ptwVOjSiQxjqOroT8SD207UE4NFf02DzBJEyQLovnL1rNxKrY+2wQIDAQAB;"
+_caldav._tcp.pogr2021               IN TXT    "path=/"
+_caldavs._tcp.pogr2021              IN TXT    "path=/"
+_carddav._tcp.pogr2021              IN TXT    "path=/"
+_carddavs._tcp.pogr2021             IN TXT    "path=/"
+; SRV (targets only): _autodiscover._tcp.pogr2021 -> cpanelemaildiscovery.cpanel.net.
+;                     _caldav(s)/_carddav(s)._tcp.pogr2021 -> gator4061.hostgator.com.
+
+; ---- Subdomain: thebarrenspinsters (other site on the same HostGator account) ----
+thebarrenspinsters                  IN A      192.185.16.162
+www.thebarrenspinsters              IN A      192.185.16.162
+autoconfig.thebarrenspinsters       IN A      192.185.16.162
+autodiscover.thebarrenspinsters     IN A      192.185.16.162
+cpanel.thebarrenspinsters           IN A      192.185.16.162
+cpcalendars.thebarrenspinsters      IN A      192.185.16.162
+cpcontacts.thebarrenspinsters       IN A      192.185.16.162
+webdisk.thebarrenspinsters          IN A      192.185.16.162
+webmail.thebarrenspinsters          IN A      192.185.16.162
+whm.thebarrenspinsters              IN A      192.185.16.162
+default._domainkey.thebarrenspinsters IN TXT  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0rb5oZGqtiAWTeqzvkqoGpuMnAIEFaRPTHFtR9nzAMK+HTQE+RpE+oO9r/ycsHNCBWAEiPoIbE4RjcdP4BIv31zdvc3LJ5var14zFgVLFdqItKEpS1KfYwlkMczyaIL8+4gEFnZfW5ZwB3DqI4rozNdBWF8y3D4+mJKmT0HjZbo5AQTxrvpIKfYeNWD+omYos+CiCoVfuXVoZBrxHDNij0/6tsQ3OXIb51cLmxzd+uUAaZ0vxwfPARB/GCeVHoGRCptaUNkD6eQknv13kURsydJfFVOd9pRSpEGIyFrZVZjvYR5DQY/Wa3O2/5PXU+ZiziQmxnUu73sgHCm87YzIkQIDAQAB;"
+_caldav._tcp.thebarrenspinsters     IN TXT    "path=/"
+_caldavs._tcp.thebarrenspinsters    IN TXT    "path=/"
+_carddav._tcp.thebarrenspinsters    IN TXT    "path=/"
+_carddavs._tcp.thebarrenspinsters   IN TXT    "path=/"
+; SRV (targets only): _autodiscover._tcp.thebarrenspinsters -> cpanelemaildiscovery.cpanel.net.
+;                     _caldav(s)/_carddav(s)._tcp.thebarrenspinsters -> gator4061.hostgator.com.
