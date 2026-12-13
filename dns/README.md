@@ -38,7 +38,9 @@ Decision (Sunday 13 December 2026): only admin@ moves. The other mailboxes have 
 
 ## Decisions
 
-- **Sunday 13 December 2026, new email host:** add thegirlsleadershipnetwork.org as a secondary domain in the existing sianrinaldi.com Google Workspace (interim). admin@ will be a Google Group delivering to a mailbox in that Workspace. Old admin@ mail is kept as a downloaded backup, not imported. Review this set-up later.
+- **Sunday 13 December 2026, email:** no new mailbox for now. admin@ will forward to hello@sianrinaldi.com. (Superseded the earlier plan to add the domain to the sianrinaldi.com Google Workspace.) Old admin@ mail is kept in the downloaded backup, not imported.
+- **Sunday 13 December 2026, addon domains:** pogr2021.com and thebarrenspinsters.com can go when HostGator is cancelled. No action needed.
+- **Sunday 13 December 2026, backup:** full account backup downloaded by Sian.
 
 ## Backups
 
