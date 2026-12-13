@@ -39,3 +39,16 @@ Decision (Sunday 13 December 2026): only admin@ moves. The other mailboxes have 
 ## Decisions
 
 - **Sunday 13 December 2026, new email host:** add thegirlsleadershipnetwork.org as a secondary domain in the existing sianrinaldi.com Google Workspace (interim). admin@ will be a Google Group delivering to a mailbox in that Workspace. Old admin@ mail is kept as a downloaded backup, not imported. Review this set-up later.
+
+## Backups
+
+- **Full cPanel account backup, Sunday 13 December 2026 (14:46 AEDT):** `backup-12.12.2026_21-46-07_tgln.tar.gz` (server time is US Central).
+  - Size 2,628,607,950 bytes (about 2.6 GB). MD5 `43f758e1d4b8a840dcc58c3e5a72f386`.
+  - Includes all mail, the home directory (5.2 GB, 124,683 files), DNS zones and 4 WordPress databases (`tgln_wrdp1` to `tgln_wrdp4`, 21.6 MB).
+  - 15 files were not copied because of permissions: 13 old database dumps in the home directory (2021 to 2025) and 2 temporary `.htaccess` files. The live databases were dumped fresh, so nothing current is missing.
+  - The file was created on the HostGator server at `/home4/tgln/`. It must be downloaded before cancellation.
+  - Take a final, mail-only backup just before cancelling, to catch mail received after this date.
+
+## Other sites on the account (confirmed by the backup)
+
+- **pogr2021.com** and **thebarrenspinsters.com** are addon domains on this HostGator account, each with a WordPress site in its own folder and its own DNS zone. Cancelling HostGator takes these down too. Decide what happens to them before step 6.
