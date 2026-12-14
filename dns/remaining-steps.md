@@ -1,6 +1,6 @@
 # Remaining steps
 
-Website and email moved off HostGator on Sunday 13 December 2026. Rollback window runs to **Sunday 27 December 2026**.
+Website and email moved off HostGator on Sunday 13 December 2026 and were confirmed working on Monday 14 December 2026. Rollback window runs to **Monday 28 December 2026**.
 
 ## During the rollback window
 
@@ -19,7 +19,7 @@ Website and email moved off HostGator on Sunday 13 December 2026. Rollback windo
    Everything else in the HostGator zone (cPanel names, old DKIM keys, SSL checks, pogr2021 and thebarrenspinsters) is not carried across.
 2. Check website (both addresses, HTTPS, redirects) and email (test message) again after the move.
 
-## On or after Sunday 27 December 2026
+## On or after Monday 28 December 2026
 
 3. Take a final mail-only download of the old admin@ mailbox, in case anything arrived before the MX change finished spreading.
 4. Cancel HostGator (hosting plan only, not the domain, which is at GoDaddy). Turn off auto-renew first and check the refund terms.
