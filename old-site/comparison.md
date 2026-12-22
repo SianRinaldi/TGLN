@@ -8,72 +8,17 @@ Every sentence on the old WordPress site, checked against the new site's copy in
 
 | Old page | New page | Same | Edited | Not on new site |
 |---|---|---|---|---|
-| join us for 2023 (`/act-dates/`) | none | 0 | 0 | 0 |
+| the girls leadership network (`/home/`) | home (now at /preview/) | 29 | 26 | 11 |
+| get involved (`/resources/`) | get involved | 15 | 8 | 9 |
+| the network (`/the-network/`) | the network | 11 | 4 | 2 |
+| get involved (`/get-involved/`) | get involved | 5 | 0 | 8 |
+| join us for 2023 (`/act-dates/`) | none | 1 | 0 | 2 |
+| our story (`/our-story/`) | our story | 6 | 6 | 1 |
+| events (`/events/`) | none | 1 | 2 | 9 |
+| 1. Gamification and Motivation with Kerstin Oberprieler (`/epsiode1/`) | blog post (Kerstin Oberprieler) | 4 | 5 | 7 |
 | blog (`/blog/`) | blog | 1 | 0 | 0 |
-| events (`/events/`) | none | 1 | 1 | 7 |
-| get involved (`/get-involved/`) | get involved | 2 | 0 | 8 |
-| girls run the world (`/girls-run-the-world/`) | girls run the world | 1 | 5 | 6 |
-| the girls leadership network (`/home/`) | home (now at /preview/) | 22 | 24 | 11 |
-| our story (`/our-story/`) | our story | 4 | 6 | 1 |
-| NSW dates (`/register-nsw/`) | none | 1 | 0 | 1 |
-| get involved (`/resources/`) | get involved | 12 | 10 | 9 |
-| the network (`/the-network/`) | the network | 10 | 4 | 2 |
-| 1. Gamification and Motivation with Kerstin Oberprieler (`/epsiode1/`) | blog post (Kerstin Oberprieler) | 0 | 8 | 8 |
-
-## events (`/events/`)
-
-### Not on new site
-
-- Join us for a fun hands-on session where you can learn and improve your communication skills.
-- You'll get to:
-- Attend a workshop by a renowned improv artist who tours and provides workshops around the world
-- Learn a little more about Finland and visit an embassy
-- For: Young leaders aged 15–25
-- When and where: Wednesday 5:15pm — 8:30pm
-- 12 Darwin, Avenue, Yarralumla
-
-### Edited
-
-- Old: Meet like-minded people from across Canberra
-  - New: In-person sessions across Canberra
-
-## get involved (`/get-involved/`)
-
-### Not on new site
-
-- Our core program includes a number of interactive forums to develop participants' leadership skills and meet a group of like-minded individuals.
-- The program is run over 5–6 monthly leadership workshops from March to September.
-- The program is available to female identifying aspiring leaders between the ages of 16–20 (roughly years 11 and 12 and two years post high school) in Canberra and surrounding areas.
-- Since 2020, we have expanded to include a NSW chapter for year 11 and 12 girls.
-- There is no charge for participation in the core program for more details on the core workshop themes, visit the ACT page or the NSW page for more details and to register.
-- We look for a range of dynamic speakers to talk about their journey, particularly around topics such as their leadership experience, emotional resilience, failures, and successes.
-- If you are interested in taking part, please contact us.
-- Please contact us.
-
-
-## girls run the world (`/girls-run-the-world/`)
-
-### Not on new site
-
-- GTRW’s success has seen the initiative expand to include over 30 participants across 15 embassies.
-- Due to restrictions involving the COVID crisis, this year’s program has been pushed to late January/early February 2022.
-- In lieu, GRTW will be hosting a number of lead-up events in October, November/December, and January.
-- Cross-cultural sharing of knowledge and exposing young women to diplomacy
-- Exposing embassies to a wider audience in the Australian community and helping them make a positive social impact by empowering women
-- More information about Finland’s Hän campaign and other recipients can be found here.
-
-### Edited
-
-- Old: Working closely with embassy staff, a GRTW participant's day might include discussing humanitarian issues, meeting with the ambassador, planning agendas for an upcoming business delegation, or running the social media for the Embassy.
-  - New: Working alongside embassy staff, a participant’s day might include discussing humanitarian issues, meeting the ambassador, planning the agenda for a business delegation, or running the embassy’s social media.
-- Old: Through experiencing embassy work first hand, participants are able to form connections within the field as they move towards achieving their goals.
-  - New: Experiencing embassy work first hand, participants build connections in the field as they work towards their own goals.
-- Old: Placing young women in situations where they are empowered to make, influence, or inform a decision within the Embassy and thus develop specific leadership skills.
-  - New: Put young women in situations where they make, influence or inform a real decision
-- Old: The Hän Honours are presented to organisations that work to promote equality and create a more equal world.
-  - New: The Hän Honours go to organisations working to build a more equal world.
-- Old: [image: girls run the world being awarded the Hans Honours Award at the Finnish Embassy]
-  - New: TGLN receiving the Hän Honours award at the Embassy of Finland
+| NSW dates (`/register-nsw/`) | none | 1 | 0 | 8 |
+| girls run the world (`/girls-run-the-world/`) | girls run the world | 3 | 4 | 6 |
 
 ## the girls leadership network (`/home/`)
 
@@ -119,6 +64,8 @@ Every sentence on the old WordPress site, checked against the new site's copy in
   - New: Initiative and project ownership
 - Old: Girls don’t just learn leadership — they practice it.
   - New: Girls do not just learn leadership at TGLN.
+- Old: why choose TGLN
+  - New: why schools choose us
 - Old: Safe, structured, professionally facilitated programs
   - New: Safe, structured, professionally facilitated sessions
 - Old: WOULD RECOMMEND. - Olivia
@@ -137,38 +84,12 @@ Every sentence on the old WordPress site, checked against the new site's copy in
   - New: From networking with other participants to hearing the stories of inspiring speakers, there are so many great things the program has to offer.
 - Old: It definitely provided clarity for me but also advice to build new relationships and skills.
   - New: It gave me clarity and the advice to build new relationships and skills.
+- Old: our sponsors
+  - New: partners and sponsors
 - Old: We acknowledge the Traditional Owners of the land where we work, live and play.
   - New: The Girls Leadership Network acknowledges the Ngunnawal people as the Traditional Custodians of the land where we work, live and play.
 - Old: We celebrate the stories, culture and traditions of Aboriginal and Torres Strait Islander Elders of all communities who also work and live on this land.
   - New: We pay our respects to Elders past and present, and we celebrate the stories, culture and traditions of Aboriginal and Torres Strait Islander peoples of all communities who also work and live on this land.
-
-## our story (`/our-story/`)
-
-### Not on new site
-
-- In 2025, we have expanded to include new session co-ordinators for our Canberra chapter with Alison McCarthy & Rachel O'Connor joining the team.
-
-### Edited
-
-- Old: Our founder, Ritu Clementi, created similar programs with the Red Cross in the United States in North Carolina and Georgia.
-  - New: Our founder, Ritu Clementi, ran similar programs with the Red Cross in North Carolina and Georgia in the United States.
-- Old: They were a great success and won several accolades, including the Martin Luther King Jr Diversity award from Nike.
-  - New: They were a success, and they won several accolades including the Martin Luther King Jr Diversity award from Nike.
-- Old: After moving to Canberra, she realised there were few long-term programs targeting senior girls across Canberra, and received a Great Ydeas grant in May 2016 to start a program.
-  - New: After moving to Canberra, Ritu found there were few long-term programs for senior girls across the ACT.
-- Old: She then started working with Asha, her daughter, who was also the target audience.
-  - New: She received a Great Ydeas grant in May 2016 to start one, and began building it with her daughter Asha, who was also the target audience.
-- Old: Asha and Ritu involved other key founding volunteers — Wendy Marman, for initial leadership content, Sian Rinaldi, Ladan Amirazizi and Catherine McGufficke.
-  - New: Asha and Ritu brought in founding volunteers: Wendy Marman on the initial leadership content, alongside Sian Rinaldi, Ladan Amirazizi and Catherine McGufficke.
-- Old: In 2020, we have expanded to include a Sydney chapter lead by TGLN alum, Gabrielle Murphy.
-  - New: In 2020 we opened a Sydney chapter, led by TGLN alum Gabrielle Murphy.
-
-## NSW dates (`/register-nsw/`)
-
-### Not on new site
-
-- Session 124 March 2021Session 228 April 2021Session 326 May 2021Session 423 June 2021Session 525 August 2021Session 622 September 2021Dates are subject to change.
-
 
 ## get involved (`/resources/`)
 
@@ -196,10 +117,6 @@ Every sentence on the old WordPress site, checked against the new site's copy in
   - New: Share what you know with girls who are ready to lead.
 - Old: Mentors willing to guide girls through interactive sessions and real-world leadership challenges
   - New: Mentor girls through a leadership challenge
-- Old: Complete our Expression of Interest form here
-  - New: complete the expression of interest form
-- Old: Join our Alumni Facebook Group here
-  - New: join the alumni group
 - Old: Other Ways to Get Involved
   - New: get involved
 - Old: Volunteer for events, projects, or mentorship
@@ -225,6 +142,70 @@ Every sentence on the old WordPress site, checked against the new site's copy in
 - Old: "Growing up is such a hard thing, you're always being influenced by the media and people's views and opinions so stepping out of your comfort zones to be a leader and not a follower can be a challenge sometimes."
   - New: You’re always being influenced by the media and other people’s opinions, so stepping out of your comfort zone to be a leader and not a follower can be a challenge.
 
+## get involved (`/get-involved/`)
+
+### Not on new site
+
+- We are looking for new leadership team members!
+- Our core program includes a number of interactive forums to develop participants' leadership skills and meet a group of like-minded individuals.
+- The program is run over 5–6 monthly leadership workshops from March to September.
+- To register your interest, please complete the form below:
+- The program is available to female identifying aspiring leaders between the ages of 16–20 (roughly years 11 and 12 and two years post high school) in Canberra and surrounding areas.
+- Since 2020, we have expanded to include a NSW chapter for year 11 and 12 girls.
+- There is no charge for participation in the core program for more details on the core workshop themes, visit the ACT page (http://thegirlsleadershipnetwork.orgregister-canberra/) or the NSW page (http://thegirlsleadershipnetwork.orgregister-sydney/) for more details and to register.
+- We look for a range of dynamic speakers to talk about their journey, particularly around topics such as their leadership experience, emotional resilience, failures, and successes.
+
+
+## join us for 2023 (`/act-dates/`)
+
+### Not on new site
+
+- Are you female identifying, between the ages of 16 - 20 and live in or around Canberra?
+- Apply for this year's cohort below!
+
+
+## our story (`/our-story/`)
+
+### Not on new site
+
+- In 2025, we have expanded to include new session co-ordinators for our Canberra chapter with Alison McCarthy & Rachel O'Connor joining the team.
+
+### Edited
+
+- Old: Our founder, Ritu Clementi, created similar programs with the Red Cross in the United States in North Carolina and Georgia.
+  - New: Our founder, Ritu Clementi, ran similar programs with the Red Cross in North Carolina and Georgia in the United States.
+- Old: They were a great success and won several accolades, including the Martin Luther King Jr Diversity award from Nike.
+  - New: They were a success, and they won several accolades including the Martin Luther King Jr Diversity award from Nike.
+- Old: After moving to Canberra, she realised there were few long-term programs targeting senior girls across Canberra, and received a Great Ydeas grant in May 2016 to start a program.
+  - New: After moving to Canberra, Ritu found there were few long-term programs for senior girls across the ACT.
+- Old: She then started working with Asha, her daughter, who was also the target audience.
+  - New: She received a Great Ydeas grant in May 2016 to start one, and began building it with her daughter Asha, who was also the target audience.
+- Old: Asha and Ritu involved other key founding volunteers — Wendy Marman, for initial leadership content, Sian Rinaldi, Ladan Amirazizi and Catherine McGufficke.
+  - New: Asha and Ritu brought in founding volunteers: Wendy Marman on the initial leadership content, alongside Sian Rinaldi, Ladan Amirazizi and Catherine McGufficke.
+- Old: In 2020, we have expanded to include a Sydney chapter lead by TGLN alum, Gabrielle Murphy.
+  - New: In 2020 we opened a Sydney chapter, led by TGLN alum Gabrielle Murphy.
+
+## events (`/events/`)
+
+### Not on new site
+
+- Famous Finnish improv artist, Kaisa Kokko, is leading a workshop for better communication.
+- Join us for a fun hands-on session where you can learn and improve your communication skills.
+- You'll get to:
+- Attend a workshop by a renowned improv artist who tours and provides workshops around the world
+- Learn a little more about Finland and visit an embassy
+- For: Young leaders aged 15–25
+- When and where: Wednesday 5:15pm — 8:30pm
+- 12 Darwin, Avenue, Yarralumla (https://maps.google.com/?q=12+Darwin+Ave,+Yarralumla&entry=gmail&source=g)
+- Register today!
+
+### Edited
+
+- Old: Meet like-minded people from across Canberra
+  - New: In-person sessions across Canberra
+- Old: Spots are limited.
+  - New: photos and media
+
 ## 1. Gamification and Motivation with Kerstin Oberprieler (`/epsiode1/`)
 
 ### Not on new site
@@ -235,13 +216,10 @@ Every sentence on the old WordPress site, checked against the new site's copy in
 - While PentaQuest helps companies use gamification for large processes or teams, gamification can also be used by an individual to enhance motivation and engagement in many different areas.
 - You can use gamification in areas of your life such as exercise and study!
 - Even ticking off items on a list (lists are progress bars!), using a fitness watch or app to track your progress and reward yourself, or measuring your savings goals using a visual is using gamification.
-- If you'd like to learn more about gamification, listen to the podcast episode here, or follow the links below.
-- You can learn more about PentaQuest on their website.
+- If you'd like to learn more about gamification, listen to the podcast episode here (https://uni-sydney.zoom.us/j/93198733894), or follow the links below.
 
 ### Edited
 
-- Old: You can listen on our host platform here, or on your preferred podcast platform including Spotify and Apple Podcasts.
-  - New: You can listen on our host platform, or on Spotify and Apple Podcasts.
 - Old: Our first podcast episode is with Kerstin Oberprieler, the co-founder and CEO of PentaQuest.
   - New: Our first episode is with Kerstin Oberprieler, co-founder and CEO of PentaQuest.
 - Old: PentaQuest specialises in employee engagement through gamification, which is the use of game mechanics and experience design to engage users to solve problems.
@@ -252,7 +230,39 @@ Every sentence on the old WordPress site, checked against the new site's copy in
   - New: Kerstin credits her interest in gamification to her love of teamwork, her psychology and commerce background, and her time at Australian consulting firm ThinkPlace.
 - Old: Anything that can be measured can be turned into a game!
   - New: Anything you can measure, you can turn into a game.
-- Old: Connect with Kerstin on LinkedIn.
-  - New: Kerstin on LinkedIn
-- Old: Watch Kerstin's TEDx talk.
-  - New: Kerstin’s TEDx talk
+
+## NSW dates (`/register-nsw/`)
+
+### Not on new site
+
+- The applications for 2021 cohort have closed.
+- | Session 1 | 24 March 2021
+- | Session 2 | 28 April 2021
+- | Session 3 | 26 May 2021
+- | Session 4 | 23 June 2021
+- | Session 5 | 25 August 2021
+- | Session 6 | 22 September 2021
+- Dates are subject to change.
+
+
+## girls run the world (`/girls-run-the-world/`)
+
+### Not on new site
+
+- GTRW’s success has seen the initiative expand to include over 30 participants across 15 embassies.
+- Due to restrictions involving the COVID crisis, this year’s program has been pushed to late January/early February 2022.
+- In lieu, GRTW will be hosting a number of lead-up events in October, November/December, and January.
+- Our goals for the takeover day in early 2022 include:
+- Cross-cultural sharing of knowledge and exposing young women to diplomacy
+- Exposing embassies to a wider audience in the Australian community and helping them make a positive social impact by empowering women
+
+### Edited
+
+- Old: Working closely with embassy staff, a GRTW participant's day might include discussing humanitarian issues, meeting with the ambassador, planning agendas for an upcoming business delegation, or running the social media for the Embassy.
+  - New: Working alongside embassy staff, a participant’s day might include discussing humanitarian issues, meeting the ambassador, planning the agenda for a business delegation, or running the embassy’s social media.
+- Old: Through experiencing embassy work first hand, participants are able to form connections within the field as they move towards achieving their goals.
+  - New: Experiencing embassy work first hand, participants build connections in the field as they work towards their own goals.
+- Old: Placing young women in situations where they are empowered to make, influence, or inform a decision within the Embassy and thus develop specific leadership skills.
+  - New: Put young women in situations where they make, influence or inform a real decision
+- Old: The Hän Honours are presented to organisations that work to promote equality and create a more equal world.
+  - New: The Hän Honours go to organisations working to build a more equal world.

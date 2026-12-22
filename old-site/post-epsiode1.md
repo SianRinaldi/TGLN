@@ -6,7 +6,7 @@
 
 ---
 
-The information on this page is also available in podcast form! You can listen on our host platform [here](https://anchor.fm/the-girls-leadership-network/episodes/1--Motivation-and-Gamification-with-Kerstin-Oberprieler-egj5d2), or on your preferred podcast platform including Spotify and Apple Podcasts.
+The information on this page is also available in podcast form! You can listen on our host platform here (https://anchor.fm/the-girls-leadership-network/episodes/1--Motivation-and-Gamification-with-Kerstin-Oberprieler-egj5d2), or on your preferred podcast platform including Spotify and Apple Podcasts.
 
 Our first podcast episode is with Kerstin Oberprieler, the co-founder and CEO of PentaQuest. PentaQuest specialises in employee engagement through gamification, which is the use of game mechanics and experience design to engage users to solve problems. Gamification takes game mechanics such as goals, avatars, and points to influence behaviour.
 
@@ -16,10 +16,10 @@ While PentaQuest helps companies use gamification for large processes or teams, 
 
 Even ticking off items on a list (lists are progress bars!), using a fitness watch or app to track your progress and reward yourself, or measuring your savings goals using a visual is using gamification.
 
-If you'd like to learn more about gamification, listen to the podcast episode [here](https://uni-sydney.zoom.us/j/93198733894), or follow the links below.
+If you'd like to learn more about gamification, listen to the podcast episode here (https://uni-sydney.zoom.us/j/93198733894), or follow the links below.
 
-You can learn more about PentaQuest on their [website](https://www.pentaquest.io/).
+You can learn more about PentaQuest on their website (https://www.pentaquest.io/).
 
-Connect with Kerstin on [LinkedIn](https://www.linkedin.com/in/kerstin-oberprieler-60026846/).
+Connect with Kerstin on LinkedIn (https://www.linkedin.com/in/kerstin-oberprieler-60026846/).
 
-Watch Kerstin's [TEDx talk](https://www.youtube.com/watch?v=R6F0CuzEu0A).
+Watch Kerstin's TEDx talk (https://www.youtube.com/watch?v=R6F0CuzEu0A).

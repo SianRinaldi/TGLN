@@ -6,6 +6,8 @@
 
 ---
 
+Famous Finnish improv artist, Kaisa Kokko, is leading a workshop for better communication.
+
 Join us for a fun hands-on session where you can learn and improve your communication skills. You'll get to:
 
 - Meet like-minded people from across Canberra
@@ -13,6 +15,10 @@ Join us for a fun hands-on session where you can learn and improve your communic
 - Learn a little more about Finland and visit an embassy
 - Experience the girls leadership network and the types of events the network presents.
 
+## details
+
 - For: Young leaders aged 15–25
 - When and where: Wednesday 5:15pm — 8:30pm
-[12 Darwin, Avenue, Yarralumla](https://maps.google.com/?q=12+Darwin+Ave,+Yarralumla&entry=gmail&source=g)
+12 Darwin, Avenue, Yarralumla (https://maps.google.com/?q=12+Darwin+Ave,+Yarralumla&entry=gmail&source=g)
+
+Spots are limited. Register today!

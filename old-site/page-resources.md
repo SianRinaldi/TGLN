@@ -6,6 +6,8 @@
 
 ---
 
+if you love what you see and want to get involved with the girls leadership network there are a few ways to get involved:
+
 The Girls Leadership Network thrives because of the support, insight, and energy of our community. Whether you’re an educator, an inspiring speaker, or a program alum, there are meaningful ways to get involved and make a real difference in the lives of Canberra’s next generation of leaders.
 
 ## Educators
@@ -33,7 +35,7 @@ Share your knowledge, experience, and passion with girls who are ready to lead. 
 - Mentors willing to guide girls through interactive sessions and real-world leadership challenges
 
 Lead a session, spark curiosity, and leave a lasting impression.
-[Complete our Expression of Interest form here](https://forms.gle/DUgGYWqaWX35Ys7U7)
+Complete our Expression of Interest form here (https://forms.gle/DUgGYWqaWX35Ys7U7)
 
 ## Alumni
 
@@ -44,7 +46,7 @@ Once a TGLN girl, always part of the network. Alumni play a vital role by:
 - Inspiring girls to dream bigger and take initiative
 
 Your journey can light the way for the next generation
-[Join our Alumni Facebook Group here](https://www.facebook.com/share/g/17oeDNRiYx/)
+Join our Alumni Facebook Group here (https://www.facebook.com/share/g/17oeDNRiYx/)
 
 ## Other Ways to Get Involved
 
